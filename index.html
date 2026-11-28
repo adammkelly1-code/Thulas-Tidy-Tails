@@ -62,7 +62,7 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(251,247,241,.88);ba
 footer .brand-logo{width:72px;height:72px}
 .brand-name{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.55rem;line-height:1}
 .brand-name small{display:block;font-family:Inter,sans-serif;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:5px;font-weight:500}
-.nav-links{display:flex;gap:34px;list-style:none;align-items:center}
+.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
 .nav-links a{text-decoration:none;font-size:.92rem;font-weight:500;color:var(--ink-soft)}
 .nav-links a:hover{color:var(--gold)}
 .nav-cta{padding:12px 22px}
@@ -276,6 +276,84 @@ footer{padding:60px 0 40px;border-top:1px solid var(--sand)}
 .socials svg{width:18px;height:18px}
 .legal{margin-top:34px;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
+
+/* header socials */
+.nav-right{display:flex;align-items:center;gap:22px}
+.head-socials{display:flex;gap:6px}
+.head-socials a{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:var(--ink-soft);border:1px solid rgba(30,43,41,.14);transition:.2s}
+.head-socials a:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.head-socials svg{width:16px;height:16px}
+/* google badge */
+.g-badge{display:inline-flex;align-items:center;gap:12px;text-decoration:none;background:var(--white);border:1px solid var(--sand);border-radius:999px;padding:8px 18px 8px 10px;box-shadow:0 10px 24px -18px rgba(30,43,41,.5);transition:transform .2s}
+.g-badge:hover{transform:translateY(-2px)}
+.g-badge svg{width:26px;height:26px}
+.g-badge b{font-family:"Cormorant Garamond",serif;font-size:1.6rem;line-height:1}
+.g-badge .stars{font-size:.95rem}
+.g-badge small{display:block;font-size:.74rem;color:var(--muted);line-height:1.2}
+/* before & after */
+.ba{background:var(--cream)}
+.ba-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.ba-frame{position:relative;aspect-ratio:3/4;max-width:480px;margin:0 auto;width:100%;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.ba-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba-frame .ba-after{clip-path:inset(0 0 0 var(--pos,50%))}
+.ba-handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:#fff;transform:translateX(-1px);pointer-events:none;box-shadow:0 0 12px rgba(0,0,0,.35)}
+.ba-handle::after{content:"";position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B8925A' stroke-width='2'%3E%3Cpath d='m9 6-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/24px no-repeat;box-shadow:0 8px 20px -6px rgba(0,0,0,.45)}
+.ba-label{position:absolute;top:16px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;background:rgba(30,43,41,.72);color:#fff;padding:6px 12px;border-radius:999px;pointer-events:none}
+.ba-label.l{left:16px}.ba-label.r{right:16px;background:var(--gold)}
+.ba-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba-hint{text-align:center;font-size:.82rem;color:var(--muted);margin-top:14px}
+.ba-pts{list-style:none;display:grid;gap:12px;margin-top:26px}
+.ba-pts li{display:flex;gap:12px;align-items:flex-start;color:var(--ink-soft)}
+.ba-pts svg{width:20px;height:20px;color:var(--gold);flex-shrink:0;margin-top:3px}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.c-items{list-style:none;display:grid;gap:12px;margin-top:30px}
+.c-items li a,.c-items li>div{display:flex;gap:16px;align-items:flex-start;text-decoration:none;background:var(--white);border:1px solid var(--sand);border-radius:14px;padding:16px 20px}
+.c-items a:hover{border-color:var(--gold-soft)}
+.c-items svg{width:22px;height:22px;color:var(--gold);flex-shrink:0;margin-top:2px}
+.c-items small{display:block;color:var(--muted);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase}
+.c-items span{font-size:.98rem;word-break:break-word}
+.hours{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:4px}
+.hours td{padding:3px 0}.hours td:last-child{text-align:right;font-weight:500}
+.hours tr.closed td{color:var(--muted)}
+.form-card{background:var(--white);border:1px solid var(--sand);border-radius:24px;padding:40px;box-shadow:var(--shadow)}
+.form-card h3{margin-bottom:6px}
+.form-card .sub{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+.fg .full{grid-column:1/-1}
+.fg fieldset{border:0;grid-column:1/-1;margin-top:8px}
+.fg legend{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:600;color:var(--sage-deep);margin-bottom:2px}
+.fg label{display:block;font-size:.8rem;font-weight:600;color:var(--ink-soft);margin-bottom:6px}
+.fg label i{font-style:normal;color:var(--muted);font-weight:400}
+.fg input,.fg select,.fg textarea{width:100%;font:inherit;font-size:.95rem;color:var(--ink);background:var(--ivory);border:1px solid var(--sand);border-radius:10px;padding:12px 14px;transition:border-color .2s,box-shadow .2s}
+.fg select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236B7A76' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:36px}
+.fg input:focus,.fg select:focus,.fg textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,146,90,.18)}
+.fg textarea{min-height:110px;resize:vertical}
+.days{display:flex;flex-wrap:wrap;gap:8px}
+.days label{margin:0}
+.days input{position:absolute;opacity:0;width:1px;height:1px}
+.days span{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid var(--sand);background:var(--ivory);font-size:.88rem;font-weight:500;cursor:pointer;transition:.2s}
+.days input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.days input:focus-visible+span{box-shadow:0 0 0 3px rgba(184,146,90,.35)}
+.form-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:22px}
+.form-foot p{font-size:.8rem;color:var(--muted);max-width:34ch}
+.sent{display:none;background:#EAF2EC;border:1px solid #BFD5C6;color:var(--sage-deep);border-radius:12px;padding:14px 18px;margin-bottom:18px;font-weight:500}
+.sent.show{display:block}
+@media (max-width:1080px){.head-socials{display:none}}
+@media (max-width:900px){
+  .ba-grid,.contact-grid{grid-template-columns:1fr;gap:44px}
+  .head-socials{display:flex}
+  .nav-right{gap:8px}
+}
+@media (max-width:600px){
+  .fg{grid-template-columns:1fr}
+  .form-card{padding:28px 20px}
+  .head-socials a{width:34px;height:34px}
+  .brand-name small{display:none}
+  .brand-logo{width:48px;height:48px}
+}
+@media (max-width:420px){.head-socials{gap:4px}.head-socials a{width:32px;height:32px}.head-socials svg{width:14px;height:14px}.brand{gap:8px}.brand-name{font-size:1.15rem}.brand-logo{width:42px;height:42px}.menu-btn{width:38px}}
+
 /* mobile book bar */
 .mbar{display:none}
 
@@ -343,15 +421,18 @@ footer{padding:60px 0 40px;border-top:1px solid var(--sand)}
       <img class="brand-logo" src="images/logo.png" alt="Thula's Tidy Tails logo" width="60" height="60">
       <span class="brand-name">Thula's Tidy Tails<small>Dog Grooming · St Neots</small></span>
     </a>
-    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" id="menuBtn"><span></span><span></span><span></span></button>
+    <div class="nav-right">
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">About Kayla</a></li>
       <li><a href="#thula">Meet Thula</a></li>
       <li><a href="#services">Services &amp; Prices</a></li>
       <li><a href="#reviews">Reviews</a></li>
-      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
       <li><a class="btn btn-gold nav-cta" href="https://book.squareup.com/appointments/bu4vahyo7h6tf3/location/L77G8XGR9NN9S/services" target="_blank" rel="noopener">Book a groom</a></li>
     </ul>
+    <div class="head-socials"><a href="https://www.instagram.com/thulastidytails" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a href="https://www.facebook.com/share/16VCyQSZst/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8Z"/></svg></a><a href="https://www.tiktok.com/@thulastidytails" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.3 1.8 3.9 4 4.1v3.3a7.4 7.4 0 0 1-4-1.2v6.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.4a2.3 2.3 0 1 0 1.5 2.1V3H16Z"/></svg></a></div>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" id="menuBtn"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
@@ -372,10 +453,8 @@ footer{padding:60px 0 40px;border-top:1px solid var(--sand)}
           Message on WhatsApp</a>
       </div>
       <div class="hero-proof">
-        <div>
-          <div class="stars" aria-label="5 stars">★★★★★</div>
-        </div>
-        <p><strong>5.0 on Google</strong><br>Loved by St Neots dog owners and their very fluffy family members.</p>
+        <a class="g-badge" href="https://www.google.com/search?q=thulas+tidy+tails+st.+neots+reviews" target="_blank" rel="noopener" aria-label="Rated 5.0 on Google, read our reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8Z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9l3.7-2.8Z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4Z"/></svg><b>5.0</b><div><div class="stars" aria-hidden="true">★★★★★</div><small>Read our Google reviews</small></div></a>
+        <p>Loved by St Neots dog owners and their very fluffy family members. <span class="confirm">To confirm rating</span></p>
       </div>
     </div>
 
@@ -498,10 +577,11 @@ footer{padding:60px 0 40px;border-top:1px solid var(--sand)}
     </div>
     <div class="reveal">
       <span class="eyebrow">Meet your groomer</span>
-      <h2>Hi, I'm Kayla.</h2>
-      <p class="lede">I started Thula's Tidy Tails because I believe every dog deserves to be groomed by someone who genuinely loves them, and to leave looking and feeling their absolute best. <span class="confirm">To confirm</span></p>
-      <p>Grooming can be a big day for a dog. So I keep things calm and quiet, work one-to-one and go at your dog's pace. Whether it's a puppy's very first groom, a nervous rescue or a fluffy cockapoo who needs a full style, I take the time to get it right.</p>
-      <p>Before we start, I'll ask how you like your dog to look and anything I should know about their health or behaviour. When you collect, I'll tell you how they got on and share any tips for keeping their coat, skin and teeth in great condition between visits.</p>
+      <h2>I'm Kayla,</h2>
+      <p class="lede">I'm the face behind and proud owner of Thula's Tidy Tails.</p>
+      <p>My love for dogs (and all animals) began when I was very young, I've always had a deep care and passion towards all animals and have always wanted to work with them.</p>
+      <p>My grooming journey started in 2023, when I started working as an assistant groomer. It didn't take long for me to fall in love with the job, and during that time I met my beloved pup Thula - the inspiration behind my business name.</p>
+      <p>As a pet parent myself, I understand how important it is to trust someone with your dog's care. That's why I am dedicated to providing a calm, gentle, and stress-free grooming experience, treating every dog as if they were my own and ensuring they are comfortable, happy, and well looked after.</p>
       <ul class="checks">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>One-to-one, never rushed</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>Breed styles or your own requests</li>
@@ -620,6 +700,33 @@ footer{padding:60px 0 40px;border-top:1px solid var(--sand)}
   </div>
 </section>
 
+<!-- BEFORE & AFTER -->
+<section class="ba" id="before-after">
+  <div class="wrap ba-grid">
+    <div class="reveal">
+      <span class="eyebrow">Before &amp; after</span>
+      <h2>Meet Poppy</h2>
+      <p class="lede" style="margin-top:18px">Poppy arrived fluffy and overgrown, and left with a soft, rounded teddy finish, a neat face that shows off her eyes, and a festive bow to match.</p>
+      <ul class="ba-pts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>Full groom with a hand-scissored teddy face</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>Even, plush body length that's easy to keep brushed</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>Tidy ears, feet and tail for a polished outline</li>
+      </ul>
+      <div style="margin-top:30px"><a class="btn btn-gold" href="#contact">Enquire about your dog</a></div>
+    </div>
+    <div class="reveal">
+      <div class="ba-frame" id="baFrame">
+        <img src="images/poppy-before.jpg" alt="Poppy, a red cockapoo, before her groom with a long fluffy coat covering her eyes" loading="lazy">
+        <img class="ba-after" src="images/poppy-after.jpg" alt="Poppy after her groom with a neat teddy face, short plush coat and a bow" loading="lazy">
+        <span class="ba-label l">Before</span><span class="ba-label r">After</span>
+        <div class="ba-handle"></div>
+        <input class="ba-range" id="baRange" type="range" min="0" max="100" value="50" aria-label="Drag to compare Poppy before and after her groom">
+      </div>
+      <p class="ba-hint">Drag the slider to see the difference</p>
+    </div>
+  </div>
+</section>
+
 <!-- REVIEWS -->
 <section id="reviews">
   <div class="wrap">
@@ -678,7 +785,7 @@ footer{padding:60px 0 40px;border-top:1px solid var(--sand)}
       <div class="photo reveal"><img src="images/husky.jpg" style="object-position:50% 20%" alt="A white husky after a de-shed groom, wearing a bow" loading="lazy"></div>
       <div class="photo reveal"><img src="images/award-winner.jpg" style="object-position:60% 50%" alt="A black poodle groomed by Kayla next to a 3rd place competition rosette" loading="lazy"></div>
     </div>
-    <p class="price-note">Every photo here is a real dog groomed by Kayla. See more on <a href="https://www.instagram.com/thulastidytails" target="_blank" rel="noopener">Instagram</a> and TikTok.</p>
+    <p class="price-note">Every photo here is a real dog groomed by Kayla. See more on <a href="https://www.instagram.com/thulastidytails" target="_blank" rel="noopener">Instagram</a>, <a href="https://www.tiktok.com/@thulastidytails" target="_blank" rel="noopener">TikTok</a> and <a href="https://www.facebook.com/share/16VCyQSZst/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>.</p>
   </div>
 </section>
 
@@ -697,8 +804,73 @@ footer{padding:60px 0 40px;border-top:1px solid var(--sand)}
       <details><summary>How often should my dog be groomed?</summary><p>Long and curly coats usually need a full groom every 4 to 8 weeks to stay mat-free. Short coats benefit from a bath, de-shed and nails every 8 to 12 weeks. Kayla will suggest the right routine for your dog.</p></details>
       <details><summary>When can my puppy have their first groom?</summary><p>Once they've had their vaccinations. An early, gentle puppy groom helps them learn that grooming is a happy experience.</p></details>
       <details><summary>Why does the price say "from"?</summary><p>Every dog is different. Size, coat type, coat condition (for example matting) and behaviour all affect how long a groom takes. Message us with your dog's breed and a photo for an exact quote.</p></details>
-      <details><summary>Where are you based?</summary><p>We're in St Neots, PE19. You'll get the full address when you book. <span class="confirm">To confirm</span></p></details>
+      <details><summary>Where are you based?</summary><p>You'll find us at Thula's Tidy Tails at Brite Barks, 85 Hardwick Rd, Eynesbury, St. Neots PE19 2UE.</p></details>
       <details><summary>What if I need to cancel?</summary><p>Life happens. Please give us at least 48 hours' notice so we can offer the slot to another dog. <span class="confirm">To confirm policy</span></p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Get in touch</span>
+      <h2>Get In Touch</h2>
+      <p class="lede" style="margin-top:18px">For enquiries about our services or to schedule an appointment, please feel free to reach out. We're always here to assist you and your furry companions.</p>
+      <ul class="c-items">
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=85+Hardwick+Rd%2C+Eynesbury%2C+St.+Neots+PE19+2UE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><div><small>Find us</small><span>Thula's Tidy Tails at Brite Barks<br>85 Hardwick Rd, Eynesbury, St. Neots PE19 2UE.</span></div></a></li>
+        <li><a href="mailto:enquiries@thulastidytails.co.uk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><small>Email</small><span>enquiries@thulastidytails.co.uk</span></div></a></li>
+        <li><a href="tel:+447445808484"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><small>Call or text</small><span>07445808484</span></div></a></li>
+        <li><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div style="flex:1"><small>Opening hours</small><table class="hours">
+              <tr><td>Tue &amp; Thu</td><td>8:30am - 5:30pm</td></tr>
+              <tr><td>Wed</td><td>9am - 6pm</td></tr>
+              <tr><td>Fri</td><td>9am - 5pm</td></tr>
+              <tr><td>Sat</td><td>9am - 3pm</td></tr>
+              <tr class="closed"><td>Sun &amp; Mon</td><td>Closed</td></tr>
+            </table></div></div></li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <form class="form-card" id="enquiry" action="https://formsubmit.co/enquiries@thulastidytails.co.uk" method="POST">
+        <div class="sent" id="sentMsg">Thank you! Your enquiry has been sent. Kayla will be in touch soon.</div>
+        <h3>Tell us about your dog</h3>
+        <p class="sub">The more we know, the better we can look after them. It only takes a minute.</p>
+        <input type="hidden" name="_subject" value="New grooming enquiry from the website">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" id="fNext" value="">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="fg">
+          <fieldset class="full"><legend>About you</legend></fieldset>
+          <div class="full"><label for="f-name">Your name</label><input id="f-name" name="Owner name" autocomplete="name" required></div>
+          <div><label for="f-phone">Phone</label><input id="f-phone" name="Phone" type="tel" autocomplete="tel" required></div>
+          <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <fieldset class="full"><legend>About your dog</legend></fieldset>
+          <div><label for="f-dog">Dog's name</label><input id="f-dog" name="Dog's name" required></div>
+          <div><label for="f-breed">Breed</label><input id="f-breed" name="Breed" placeholder="e.g. Cockapoo" required></div>
+          <div><label for="f-age">Age</label><select id="f-age" name="Age" required><option value="" disabled selected>Choose…</option><option>Puppy (under 6 months)</option><option>6 to 12 months</option><option>1 to 7 years</option><option>8 years or older</option></select></div>
+          <div><label for="f-size">Size</label><select id="f-size" name="Size" required><option value="" disabled selected>Choose…</option><option>Small (up to 10kg)</option><option>Medium (10 to 25kg)</option><option>Large (25 to 40kg)</option><option>Extra large (40kg+)</option></select></div>
+          <div><label for="f-coat">Coat condition</label><select id="f-coat" name="Coat condition" required><option value="" disabled selected>Choose…</option><option>Well brushed, no knots</option><option>A few knots</option><option>Matted in places</option><option>Heavily matted</option><option>Not sure</option></select></div>
+          <div><label for="f-temp">How are they with grooming?</label><select id="f-temp" name="How are they with grooming?" required><option value="" disabled selected>Choose…</option><option>Calm and happy</option><option>A little nervous</option><option>Very nervous or anxious</option><option>Can be snappy or reactive</option><option>First ever groom</option></select></div>
+          <div class="full"><label for="f-health">Health, allergies or anything we should know <i>(optional)</i></label><input id="f-health" name="Health or allergies" placeholder="e.g. sensitive skin, arthritis, doesn't like paws touched"></div>
+          <fieldset class="full"><legend>Your groom</legend></fieldset>
+          <div><label for="f-svc">Service</label><select id="f-svc" name="Service" required><option value="" disabled selected>Choose…</option><option>Full groom</option><option>Bath &amp; brush</option><option>Puppy groom</option><option>Nails or tidy up</option><option>Teeth cleaning</option><option>Christmas Spa Package</option><option>Not sure, please advise</option></select></div>
+          <div><label for="f-when">Groomed before?</label><select id="f-when" name="Groomed before?"><option value="" disabled selected>Choose…</option><option>Yes, every few weeks</option><option>Yes, but it's been a while</option><option>No, this is their first groom</option></select></div>
+          <div class="full"><label>Preferred days <i>(optional)</i></label>
+            <div class="days">
+              <label><input type="checkbox" name="Preferred days" value="Tue"><span>Tue</span></label>
+              <label><input type="checkbox" name="Preferred days" value="Wed"><span>Wed</span></label>
+              <label><input type="checkbox" name="Preferred days" value="Thu"><span>Thu</span></label>
+              <label><input type="checkbox" name="Preferred days" value="Fri"><span>Fri</span></label>
+              <label><input type="checkbox" name="Preferred days" value="Sat"><span>Sat</span></label>
+            </div>
+          </div>
+          <div class="full"><label for="f-msg">Anything else? <i>(optional)</i></label><textarea id="f-msg" name="Message" placeholder="The look you'd like, questions, or a link to a photo"></textarea></div>
+        </div>
+        <div class="form-foot">
+          <p>We only use your details to reply to your enquiry.</p>
+          <button class="btn btn-gold" type="submit">Send enquiry</button>
+        </div>
+      </form>
     </div>
   </div>
 </section>
@@ -720,7 +892,7 @@ footer{padding:60px 0 40px;border-top:1px solid var(--sand)}
         <li><a href="tel:+447445808484"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><small>Call or text</small><span>07445 808484</span></div></a></li>
         <li><a href="mailto:enquiries@thulastidytails.co.uk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><small>Email</small><span>enquiries@thulastidytails.co.uk</span></div></a></li>
         <li><a href="https://www.instagram.com/thulastidytails" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><small>Instagram</small><span>@thulastidytails</span></div></a></li>
-        <li><a href="#" onclick="return false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Opening hours</small><span>Mon to Fri, 9am to 5pm <span class="confirm">To confirm</span></span></div></a></li>
+        <li><a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Opening hours</small><span>Tue &amp; Thu 8:30am - 5:30pm · Wed 9am - 6pm<br>Fri 9am - 5pm · Sat 9am - 3pm · Sun &amp; Mon closed</span></div></a></li>
       </ul>
     </div>
   </div>
@@ -737,8 +909,8 @@ footer{padding:60px 0 40px;border-top:1px solid var(--sand)}
       </a>
       <div class="socials">
         <a href="https://www.instagram.com/thulastidytails" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-        <a href="https://linktr.ee/Thulastidytails" target="_blank" rel="noopener" aria-label="Facebook and TikTok via Linktree"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8Z"/></svg></a>
-        <a href="https://linktr.ee/Thulastidytails" target="_blank" rel="noopener" aria-label="TikTok via Linktree"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.3 1.8 3.9 4 4.1v3.3a7.4 7.4 0 0 1-4-1.2v6.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.4a2.3 2.3 0 1 0 1.5 2.1V3H16Z"/></svg></a>
+        <a href="https://www.facebook.com/share/16VCyQSZst/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8Z"/></svg></a>
+        <a href="https://www.tiktok.com/@thulastidytails" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.3 1.8 3.9 4 4.1v3.3a7.4 7.4 0 0 1-4-1.2v6.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.4a2.3 2.3 0 1 0 1.5 2.1V3H16Z"/></svg></a>
         <a href="https://wa.me/447445808484" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg></a>
       </div>
     </div>
@@ -754,6 +926,11 @@ footer{padding:60px 0 40px;border-top:1px solid var(--sand)}
 <script>
   document.querySelectorAll('[data-until]').forEach(el => { if (new Date() >= new Date(el.dataset.until)) el.remove(); });
   document.getElementById('yr').textContent = new Date().getFullYear();
+  const baF = document.getElementById('baFrame'), baR = document.getElementById('baRange');
+  if (baF && baR) baR.addEventListener('input', () => baF.style.setProperty('--pos', baR.value + '%'));
+  const nx = document.getElementById('fNext'); if (nx) nx.value = location.origin + location.pathname + '?sent=1#contact';
+  if (new URLSearchParams(location.search).get('sent')) { const m = document.getElementById('sentMsg'); if (m) m.classList.add('show'); }
+
   const btn = document.getElementById('menuBtn'), links = document.getElementById('navLinks');
   btn.addEventListener('click', () => { const o = links.classList.toggle('open'); btn.setAttribute('aria-expanded', o); });
   links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { links.classList.remove('open'); btn.setAttribute('aria-expanded', false); }));
